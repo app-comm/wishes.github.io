@@ -6,13 +6,15 @@
 <title>A Christmas wish for you</title>
 <meta property="og:title" content="A Christmas wish for you 🎄">
 <meta property="og:description" content="Tap to open your surprise.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Noto+Serif:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <button id="door" aria-label="Open your Christmas wish">
   <span class="leaf l"></span><span class="leaf r"></span>
-  <span class="tap"><img src="images/arrow.svg" alt="" style="width:64px"><img src="images/santa.svg" alt="Santa" style="display:block;width:200px;margin:0 auto 20px"><b>Tap to open</b></span>
+  <span class="tap"><img src="images/arrow.svg" alt="" width="64" height="64" fetchpriority="high"><img src="images/santa.svg" alt="Santa" width="200" height="200" fetchpriority="high" style="display:block;width:200px;margin:0 auto 20px"><b>Tap to open</b></span>
 </button>
 
 <main>
@@ -20,7 +22,7 @@
   <div class="sub">is wishing you a</div>
   <h2>Merry<br>Christmas</h2>
   <div id="count"></div>
-  <div class="friends"><img src="images/snowman.svg" alt="Snowman" style="width:45%"><img src="images/snow-globe.svg" alt="Snow globe" style="width:45%"></div>
+  <div class="friends"><img src="images/snowman.svg" alt="Snowman" loading="lazy" decoding="async" style="width:45%"><img src="images/snow-globe.svg" alt="Snow globe" loading="lazy" decoding="async" style="width:45%"></div>
   <p class="msg">May this season bring happiness and joy to you and your family, today, tomorrow and always. 🎁</p>
 </main>
 
