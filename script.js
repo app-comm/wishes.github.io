@@ -36,7 +36,7 @@ const makeWish = () => {
 };
 $('make').onclick = makeWish;
 
-const text = () => 'I have a Christmas surprise for you 🎄 ' + link;
+const text = () => 'I have a Christmas surprise for you 🎄 Open your wish here: ' + link;
 $('wa').onclick = () => location.href = 'https://wa.me/?text=' + encodeURIComponent(text());
 $('more').onclick = async () => {
   try {
@@ -55,14 +55,17 @@ document.querySelector('h2').innerHTML = ['Merry', 'Christmas'].map(word =>
 
 
 const pics = ['images/edge-1.svg', 'images/edge-2.svg', 'images/edge-3.svg'];
+const tilesPerSide = Math.ceil(innerHeight / 56 / pics.length) * pics.length;
 for (const side of ['left', 'right']) {
   const bar = document.createElement('div');
   bar.className = 'edge ' + side;
   const run = document.createElement('div');
-  for (let i = 0; i < 48; i++) {
+  for (let i = 0; i < tilesPerSide * 2; i++) {
     const im = new Image();
     im.src = pics[i % 3];
     im.alt = '';
+    im.loading = 'lazy';
+    im.decoding = 'async';
     run.append(im);
   }
   bar.append(run);
